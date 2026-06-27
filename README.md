@@ -11,12 +11,9 @@ Landing page moderna e responsiva para apresentação de veículos, desenvolvida
 ## ✨ Funcionalidades
 
 * 🚘 Exibição de veículos disponíveis.
-* 📋 Apresentação de informações dos carros (modelo, ano, preço e características).
-* 🖼️ Galeria de imagens dos veículos.
-* 🔍 Organização visual para facilitar a busca e visualização dos carros.
+* 📋 Apresentação de informações dos carros.
 * 📱 Layout responsivo para diferentes dispositivos.
 * 🎨 Animações e efeitos visuais.
-* 🔗 Botões de ação para interação com o usuário.
 
 ## 📚 Aprendizados
 
@@ -26,7 +23,6 @@ Durante o desenvolvimento do projeto, foram aprimorados conhecimentos em:
 * Estruturação semântica utilizando HTML5.
 * Desenvolvimento de layouts responsivos com CSS3.
 * Manipulação de elementos da página com JavaScript.
-* Organização e exibição dinâmica de informações.
 * Aplicação de boas práticas no desenvolvimento Front-End.
 
 ACESSE O SITE: https://vikzzy-code.github.io/FP-SELECTION/
